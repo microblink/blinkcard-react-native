@@ -6,7 +6,7 @@
 	<dict>
 		<key>ios-arm64/BlinkCardUX.framework/BlinkCardUX</key>
 		<data>
-		OMaURhEHddhDIIo4OwQq9PorKeI=
+		X4OyphtusK6nZFphu/IAkTiykHg=
 		</data>
 		<key>ios-arm64/BlinkCardUX.framework/BlinkCardUX_BlinkCardUX.bundle/Assets.car</key>
 		<data>
@@ -14,7 +14,7 @@
 		</data>
 		<key>ios-arm64/BlinkCardUX.framework/BlinkCardUX_BlinkCardUX.bundle/Info.plist</key>
 		<data>
-		WgzO3MtXXq6BUKhCvE3pMTm4mZw=
+		2kUvmzZyKDkHW257bmGzXHxYqgg=
 		</data>
 		<key>ios-arm64/BlinkCardUX.framework/BlinkCardUX_BlinkCardUX.bundle/MBbeep.wav</key>
 		<data>
@@ -100,7 +100,7 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			L5aDCprbN4Wv1DBTos72MO81Z3g=
+			j1sXcUnAz0kH7b6jgRLuDmxjQCs=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -530,11 +530,11 @@
 		</dict>
 		<key>ios-arm64/BlinkCardUX.framework/Info.plist</key>
 		<data>
-		T76sRWJ7ufZ6YPVaWIJZiGj+/4s=
+		QubNyDzNM3sKaKMFnjlq4VOn9LY=
 		</data>
 		<key>ios-arm64/BlinkCardUX.framework/Modules/BlinkCardUX.swiftmodule/arm64-apple-ios.abi.json</key>
 		<data>
-		e1yACUxa1fiVDIl7gV1oC+S/LjA=
+		wg7iyuv2JJAFzanwh+olUOAXmic=
 		</data>
 		<key>ios-arm64/BlinkCardUX.framework/Modules/BlinkCardUX.swiftmodule/arm64-apple-ios.package.swiftinterface</key>
 		<data>
@@ -554,15 +554,15 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/BlinkCardUX.framework/BlinkCardUX</key>
 		<data>
-		8bXhF4SqcvHznRA9EqBltmagKjg=
+		vauDFW0njesf7MDNMPtlo9lz+zw=
 		</data>
 		<key>ios-arm64_x86_64-simulator/BlinkCardUX.framework/BlinkCardUX_BlinkCardUX.bundle/Assets.car</key>
 		<data>
-		ugVq/ArqzksRMuB/W9G7PgK/Qas=
+		9yTDgGK06uKKmOPA+hADU9J91os=
 		</data>
 		<key>ios-arm64_x86_64-simulator/BlinkCardUX.framework/BlinkCardUX_BlinkCardUX.bundle/Info.plist</key>
 		<data>
-		gwcnHH7TbQQevNbri45a3HzgZzg=
+		KFn6XwyFArHQdDicQ6WVToqyGuk=
 		</data>
 		<key>ios-arm64_x86_64-simulator/BlinkCardUX.framework/BlinkCardUX_BlinkCardUX.bundle/MBbeep.wav</key>
 		<data>
@@ -574,7 +574,7 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/BlinkCardUX.framework/BlinkCardUX_BlinkCardUX.bundle/_CodeSignature/CodeDirectory</key>
 		<data>
-		wU8ru3hN1nTSp1/c8YAayKa+nTE=
+		jvn7Q70O5P42bhJPlAg8mGjoEtM=
 		</data>
 		<key>ios-arm64_x86_64-simulator/BlinkCardUX.framework/BlinkCardUX_BlinkCardUX.bundle/_CodeSignature/CodeRequirements</key>
 		<data>
@@ -582,7 +582,7 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/BlinkCardUX.framework/BlinkCardUX_BlinkCardUX.bundle/_CodeSignature/CodeResources</key>
 		<data>
-		aymQpPkXO9QIH+/qqSelkkhtcMI=
+		56p8LFOWsGMwHv8jPC2oO+Wogbc=
 		</data>
 		<key>ios-arm64_x86_64-simulator/BlinkCardUX.framework/BlinkCardUX_BlinkCardUX.bundle/_CodeSignature/CodeSignature</key>
 		<data>
@@ -664,7 +664,7 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			L5aDCprbN4Wv1DBTos72MO81Z3g=
+			j1sXcUnAz0kH7b6jgRLuDmxjQCs=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -1094,11 +1094,11 @@
 		</dict>
 		<key>ios-arm64_x86_64-simulator/BlinkCardUX.framework/Info.plist</key>
 		<data>
-		zCzGat8Kml/dMqfRKcqllqUUs68=
+		Radna+fKrmFYkgzhm7WD+rm/elY=
 		</data>
 		<key>ios-arm64_x86_64-simulator/BlinkCardUX.framework/Modules/BlinkCardUX.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		sZyuN6+3KFWRDNRNNOzjse/WB08=
+		9vAizGndTDzq5pK2UuUCnzxi7j4=
 		</data>
 		<key>ios-arm64_x86_64-simulator/BlinkCardUX.framework/Modules/BlinkCardUX.swiftmodule/arm64-apple-ios-simulator.package.swiftinterface</key>
 		<data>
@@ -1118,7 +1118,7 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/BlinkCardUX.framework/Modules/BlinkCardUX.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		sZyuN6+3KFWRDNRNNOzjse/WB08=
+		9vAizGndTDzq5pK2UuUCnzxi7j4=
 		</data>
 		<key>ios-arm64_x86_64-simulator/BlinkCardUX.framework/Modules/BlinkCardUX.swiftmodule/x86_64-apple-ios-simulator.package.swiftinterface</key>
 		<data>
@@ -1138,7 +1138,7 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/BlinkCardUX.framework/_CodeSignature/CodeResources</key>
 		<data>
-		rQv9IU4f3cBp/x9syn6pUxBD8AU=
+		YZwhFj8pWhn/4UjU48cHI0YtL24=
 		</data>
 	</dict>
 	<key>files2</key>
@@ -1147,7 +1147,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			5q8DoqM7Pxz6b0J5Ri3tr6dRSt+N2qqjYRSG2k0HCvo=
+			Z4BxfDnWHVPwHgqxG9ILs3WBd6W9bcSFpqtk5700bYU=
 			</data>
 		</dict>
 		<key>ios-arm64/BlinkCardUX.framework/BlinkCardUX_BlinkCardUX.bundle/Assets.car</key>
@@ -1161,7 +1161,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			pRaHjXT3qDsi2zJZhbZqBAJHaFISeN6Wl/vanuGGKAU=
+			VW9cm88Pmwu6uHjoH7tgBol/gu96MfMiVCcMt2aJGyg=
 			</data>
 		</dict>
 		<key>ios-arm64/BlinkCardUX.framework/BlinkCardUX_BlinkCardUX.bundle/MBbeep.wav</key>
@@ -1254,7 +1254,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			9lDM6qq4CijOMhmLAV2UOn9X+XMNAJprEmm/n14egNM=
+			mD8DQP5BKETyBmtCwnYzf4zs9c2NtGBceLKOVzJZAYA=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -1686,14 +1686,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			74sXCfcaR2xfKWIrg5Otk1zaGSreWmlD46LYEPSWHf4=
+			RAxhkxryLwhLR9A0CaGABJQ/Zsq7IN4ycnfogNgZjpk=
 			</data>
 		</dict>
 		<key>ios-arm64/BlinkCardUX.framework/Modules/BlinkCardUX.swiftmodule/arm64-apple-ios.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			2bhp/in1/mjEFA+iGw528Qh6wfvULJdkJ4PMKF4xHuw=
+			z/+D66rOcXxaJ8JJFz78tgX0jlVdE13GOvrbdGztjGc=
 			</data>
 		</dict>
 		<key>ios-arm64/BlinkCardUX.framework/Modules/BlinkCardUX.swiftmodule/arm64-apple-ios.package.swiftinterface</key>
@@ -1728,21 +1728,21 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			JCptGSmXZkZ3KakRVeLf+ZFz0r/WUAWIT7Bu0TH1+Kg=
+			oqzVFWeZZNLzthnUwTr4RLvwX6d+PhO43Ey0UQ7ul94=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/BlinkCardUX.framework/BlinkCardUX_BlinkCardUX.bundle/Assets.car</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			8R5NkFcosgrQ/yRpKeHnpZSsPSvNJ0Dw4hPhnCXcMrw=
+			bJO3LK6ccpu4h4zYbFCS4VmpoKQK1VuawYyQBGvRi1c=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/BlinkCardUX.framework/BlinkCardUX_BlinkCardUX.bundle/Info.plist</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			CSpOHuLdfZ+XtdDkwfroH32MVl8SUeDhvv4jEG0jK7w=
+			3cNmgT3urzFAKLZP6xloUi7fHWqRFxuMNRDe0zC5IEQ=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/BlinkCardUX.framework/BlinkCardUX_BlinkCardUX.bundle/MBbeep.wav</key>
@@ -1763,7 +1763,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			PM/mwg0Fxzni7JNdxojCRsyz9bFec39wuOM0lWPlfNQ=
+			ZM6MP0nE/+cYKtcWRdGTTLYsQ1F0YnYDXyqjLdlS2cM=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/BlinkCardUX.framework/BlinkCardUX_BlinkCardUX.bundle/_CodeSignature/CodeRequirements</key>
@@ -1777,7 +1777,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			DmMpnnXcCJ78fUt1gPPf3a278lefqp/1uyf+YqJTzAQ=
+			Trilq+rYB+uPOeVR8kN9+lfieNVRdDb3EtMmyvSe6do=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/BlinkCardUX.framework/BlinkCardUX_BlinkCardUX.bundle/_CodeSignature/CodeSignature</key>
@@ -1863,7 +1863,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			9lDM6qq4CijOMhmLAV2UOn9X+XMNAJprEmm/n14egNM=
+			mD8DQP5BKETyBmtCwnYzf4zs9c2NtGBceLKOVzJZAYA=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -2295,14 +2295,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			KzeltLKg4iPJ35gHrfNlEO2AbfIyNZE03jif5xrNX9M=
+			/VyJmHINIMF10qRmsMej68O/WVeKOb+tGwcpqGIBkKU=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/BlinkCardUX.framework/Modules/BlinkCardUX.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			u65v67qrHVHCRWNs03q1tq3dQkXdu5xlE/Hgkw9Xv94=
+			FgLpPdnipVxmB0pD8A7R1EjTFFhEikcrtvrc02B7/ho=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/BlinkCardUX.framework/Modules/BlinkCardUX.swiftmodule/arm64-apple-ios-simulator.package.swiftinterface</key>
@@ -2337,7 +2337,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			u65v67qrHVHCRWNs03q1tq3dQkXdu5xlE/Hgkw9Xv94=
+			FgLpPdnipVxmB0pD8A7R1EjTFFhEikcrtvrc02B7/ho=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/BlinkCardUX.framework/Modules/BlinkCardUX.swiftmodule/x86_64-apple-ios-simulator.package.swiftinterface</key>
@@ -2372,7 +2372,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			FvVC7JjP7zxTkf5Ds8VJSxlc4LXcnkBSTbRBEAAY80g=
+			Cg0k1WvE2hfc8f/D62BhSYjlL/4SDTACGtyMT2461sM=
 			</data>
 		</dict>
 	</dict>
