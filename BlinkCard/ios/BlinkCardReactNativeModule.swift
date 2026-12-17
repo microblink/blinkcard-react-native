@@ -82,7 +82,7 @@ public class BlinkCardReactNativeModule: NSObject {
                     throw BlinkCardReactNativeError.initializationError(message: "The BlinkCard SDK is not initialized. Call the loadSdk() method to pre-load the SDK first, or try running the performScan() method with a valid internet connection.")
                 }
                 
-                let session = try await blinkCardSdk.createScanningSession(sessionSettings: BlinkCardDeserializationUtils.deserializeSessionSettings(blinkCardSessionSettings))
+                let session = try await blinkCardSdk.createScanningSession(sessionSettings: BlinkCardDeserializationUtils.deserializeSessionSettings(blinkCardSessionSettings, isDirectApi: true))
                 
                 await addReactNativePinglet(with: session.getSessionNumber())
                 

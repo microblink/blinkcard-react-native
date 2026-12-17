@@ -1,6 +1,6 @@
 {
   "name": "@microblink/blinkcard-react-native",
-  "version": "3001.0.0",
+  "version": "3001.0.1",
   "description": "React Native module for BlinkCard, SDK for scanning and OCR of credit or payment cards.",
   "main": "./lib/module/index.js",
   "types": "./lib/typescript/src/index.d.ts",
@@ -33,7 +33,9 @@
   ],
   "scripts": {
     "prepare": "bob build",
-    "typecheck": "tsc"
+    "typecheck": "tsc",
+    "test": "jest",
+    "test:coverage": "jest --coverage"
   },
   "keywords": [
     "react-native",
@@ -66,12 +68,15 @@
     "registry": "https://registry.npmjs.org/"
   },
   "devDependencies": {
-  "@react-native-community/cli": "17.0.1",
-  "react-native": "^0.82.1",
-  "del-cli": "^5.1.0",
-  "react-native-builder-bob": "^0.40.10",
-  "typescript": "^5.2.2"
-},
+    "@react-native-community/cli": "17.0.1",
+    "@types/jest": "^30.0.0",
+    "del-cli": "^5.1.0",
+    "jest": "^30.5.2",
+    "react-native": "^0.82.1",
+    "react-native-builder-bob": "^0.40.10",
+    "ts-jest": "^29.4.15",
+    "typescript": "^5.2.2"
+  },
   "peerDependencies": {
     "react": "*",
     "react-native": "*"

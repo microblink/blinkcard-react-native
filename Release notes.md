@@ -1,3 +1,13 @@
+## 3001.0.1
+
+Version 3001.0.1 of the BlinkCard React Native SDK.
+
+- Updated to [iOS SDK v3001.0.2](https://github.com/microblink/blinkcard-ios/releases/tag/v3001.0.2). Android SDK remains at v3001.0.0.
+
+### Bug fixes
+
+- **iOS:** Fixed `performDirectApiScan` processing images in video mode. DirectAPI sessions now use photo mode (`InputImageSource.photo`). This improves results for still images that are not perfectly framed (for example, tilted or off-center cards). The camera scanning flow (`performScan`) is unchanged and still uses video mode.
+
 ## 3001.0.0
 
 Version 3001.0.0 of the BlinkCard React Native SDK.

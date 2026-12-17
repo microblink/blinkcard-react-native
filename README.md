@@ -10,7 +10,7 @@ The BlinkCard SDK is a comprehensive solution for implementing secure card scann
 
 However, since the wrapper is open source, you can add the features you need on your own.
 
-**Current release:** [3001.0.0](Release%20notes.md) (native Android & iOS SDK 3001.0.0). Upgrading from 3000.x? See [Release notes](Release%20notes.md#300100).
+**Current release:** [3001.0.1](Release%20notes.md) (native Android SDK 3001.0.0, native iOS SDK 3001.0.2). Upgrading from 3000.x? See [Release notes](Release%20notes.md#300100).
 
 # Table of contents
 - [Licensing](#licensing)

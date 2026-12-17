@@ -37,7 +37,7 @@ if [ "$IS_LOCAL_BUILD" = true ]; then
 
   # Go the sample folder and install the library
   popd > /dev/null
-  npm i --save $blink_card_plugin_path/microblink-blinkcard-react-native-3001.0.0.tgz
+  npm i --save $blink_card_plugin_path/microblink-blinkcard-react-native-3001.0.1.tgz
 
 else
   # Download BlinkCard React Native via NPM

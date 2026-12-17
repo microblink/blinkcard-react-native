@@ -73,8 +73,8 @@ struct BlinkCardDeserializationUtils {
         )
     }
 
-    static func deserializeSessionSettings(_ sessionSettingsDict: [String: Any]) -> BlinkCardSessionSettings {
-        var sessionSettings = BlinkCardSessionSettings()
+    static func deserializeSessionSettings(_ sessionSettingsDict: [String: Any], isDirectApi: Bool = false) -> BlinkCardSessionSettings {
+        var sessionSettings = BlinkCardSessionSettings(inputImageSource: isDirectApi ? .photo : .video)
         
         if let stepTimeoutDuration = sessionSettingsDict["stepTimeTimeoutInterval"] as? Int {
             sessionSettings.stepTimeoutDuration = TimeInterval(stepTimeoutDuration) / 1000.0

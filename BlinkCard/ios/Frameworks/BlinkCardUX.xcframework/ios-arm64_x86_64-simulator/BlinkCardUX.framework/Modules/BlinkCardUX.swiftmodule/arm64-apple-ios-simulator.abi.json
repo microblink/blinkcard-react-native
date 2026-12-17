@@ -18075,917 +18075,917 @@
   },
   "ConstValues": [
     {
-      "filePath": "\/Users\/juraskrlec\/Documents\/SDKs\/CoreIdentity\/sdk-core-ios\/.build\/Build\/Intermediates.noindex\/ArchiveIntermediates\/BlinkCardUX\/IntermediateBuildFilesPath\/BlinkCardUX.build\/Release-iphonesimulator\/BlinkCardUX-t.build\/DerivedSources\/resource_bundle_accessor.swift",
+      "filePath": "\/Users\/tonikreso\/Desktop\/sdks\/sdk-core-ios\/.build\/Build\/Intermediates.noindex\/ArchiveIntermediates\/BlinkCardUX\/IntermediateBuildFilesPath\/BlinkCardUX.build\/Release-iphonesimulator\/BlinkCardUX-t.build\/DerivedSources\/resource_bundle_accessor.swift",
       "kind": "StringLiteral",
       "offset": 307,
       "length": 25,
       "value": "\"BlinkCardUX_BlinkCardUX\""
     },
     {
-      "filePath": "\/Users\/juraskrlec\/Documents\/SDKs\/CoreIdentity\/sdk-core-ios\/.build\/Build\/Intermediates.noindex\/ArchiveIntermediates\/BlinkCardUX\/IntermediateBuildFilesPath\/BlinkCardUX.build\/Release-iphonesimulator\/BlinkCardUX-t.build\/DerivedSources\/resource_bundle_accessor.swift",
+      "filePath": "\/Users\/tonikreso\/Desktop\/sdks\/sdk-core-ios\/.build\/Build\/Intermediates.noindex\/ArchiveIntermediates\/BlinkCardUX\/IntermediateBuildFilesPath\/BlinkCardUX.build\/Release-iphonesimulator\/BlinkCardUX-t.build\/DerivedSources\/resource_bundle_accessor.swift",
       "kind": "Array",
       "offset": 979,
       "length": 2,
       "value": "[]"
     },
     {
-      "filePath": "\/Users\/juraskrlec\/Documents\/SDKs\/CoreIdentity\/sdk-core-ios\/.build\/Build\/Intermediates.noindex\/ArchiveIntermediates\/BlinkCardUX\/IntermediateBuildFilesPath\/BlinkCardUX.build\/Release-iphonesimulator\/BlinkCardUX-t.build\/DerivedSources\/resource_bundle_accessor.swift",
+      "filePath": "\/Users\/tonikreso\/Desktop\/sdks\/sdk-core-ios\/.build\/Build\/Intermediates.noindex\/ArchiveIntermediates\/BlinkCardUX\/IntermediateBuildFilesPath\/BlinkCardUX.build\/Release-iphonesimulator\/BlinkCardUX-t.build\/DerivedSources\/resource_bundle_accessor.swift",
       "kind": "StringLiteral",
       "offset": 1506,
       "length": 9,
       "value": "\".bundle\""
     },
     {
-      "filePath": "\/Users\/juraskrlec\/Documents\/SDKs\/CoreIdentity\/sdk-core-ios\/.build\/Build\/Intermediates.noindex\/ArchiveIntermediates\/BlinkCardUX\/IntermediateBuildFilesPath\/BlinkCardUX.build\/Release-iphonesimulator\/BlinkCardUX-t.build\/DerivedSources\/resource_bundle_accessor.swift",
+      "filePath": "\/Users\/tonikreso\/Desktop\/sdks\/sdk-core-ios\/.build\/Build\/Intermediates.noindex\/ArchiveIntermediates\/BlinkCardUX\/IntermediateBuildFilesPath\/BlinkCardUX.build\/Release-iphonesimulator\/BlinkCardUX-t.build\/DerivedSources\/resource_bundle_accessor.swift",
       "kind": "StringLiteral",
       "offset": 1658,
       "length": 53,
       "value": "\"unable to find bundle named BlinkCardUX_BlinkCardUX\""
     },
     {
-      "filePath": "\/Users\/juraskrlec\/Documents\/SDKs\/CoreIdentity\/sdk-core-ios\/blinkcard-ios\/Source\/BlinkCardUX\/Analyzer\/BlinkCardAnalyzer.swift",
+      "filePath": "\/Users\/tonikreso\/Desktop\/sdks\/sdk-core-ios\/blinkcard-ios\/Source\/BlinkCardUX\/Analyzer\/BlinkCardAnalyzer.swift",
       "kind": "BooleanLiteral",
       "offset": 1399,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/juraskrlec\/Documents\/SDKs\/CoreIdentity\/sdk-core-ios\/blinkcard-ios\/Source\/BlinkCardUX\/Analyzer\/BlinkCardAnalyzer.swift",
+      "filePath": "\/Users\/tonikreso\/Desktop\/sdks\/sdk-core-ios\/blinkcard-ios\/Source\/BlinkCardUX\/Analyzer\/BlinkCardAnalyzer.swift",
       "kind": "BooleanLiteral",
       "offset": 1430,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/juraskrlec\/Documents\/SDKs\/CoreIdentity\/sdk-core-ios\/blinkcard-ios\/Source\/BlinkCardUX\/Analyzer\/BlinkCardAnalyzer.swift",
+      "filePath": "\/Users\/tonikreso\/Desktop\/sdks\/sdk-core-ios\/blinkcard-ios\/Source\/BlinkCardUX\/Analyzer\/BlinkCardAnalyzer.swift",
       "kind": "Array",
       "offset": 1982,
       "length": 2,
       "value": "[]"
     },
     {
-      "filePath": "\/Users\/juraskrlec\/Documents\/SDKs\/CoreIdentity\/sdk-core-ios\/blinkcard-ios\/Source\/BlinkCardUX\/ScanningUX\/BlinkCardOnboardingStep.swift",
+      "filePath": "\/Users\/tonikreso\/Desktop\/sdks\/sdk-core-ios\/blinkcard-ios\/Source\/BlinkCardUX\/ScanningUX\/BlinkCardOnboardingStep.swift",
       "kind": "IntegerLiteral",
       "offset": 569,
       "length": 16,
       "value": "1"
     },
     {
-      "filePath": "\/Users\/juraskrlec\/Documents\/SDKs\/CoreIdentity\/sdk-core-ios\/blinkcard-ios\/Source\/BlinkCardUX\/ScanningUX\/BlinkCardOnboardingStep.swift",
+      "filePath": "\/Users\/tonikreso\/Desktop\/sdks\/sdk-core-ios\/blinkcard-ios\/Source\/BlinkCardUX\/ScanningUX\/BlinkCardOnboardingStep.swift",
       "kind": "IntegerLiteral",
       "offset": 587,
       "length": 10,
       "value": "2"
     },
     {
-      "filePath": "\/Users\/juraskrlec\/Documents\/SDKs\/CoreIdentity\/sdk-core-ios\/blinkcard-ios\/Source\/BlinkCardUX\/ScanningUX\/BlinkCardOnboardingStep.swift",
+      "filePath": "\/Users\/tonikreso\/Desktop\/sdks\/sdk-core-ios\/blinkcard-ios\/Source\/BlinkCardUX\/ScanningUX\/BlinkCardOnboardingStep.swift",
       "kind": "IntegerLiteral",
       "offset": 599,
       "length": 9,
       "value": "3"
     },
     {
-      "filePath": "\/Users\/juraskrlec\/Documents\/SDKs\/CoreIdentity\/sdk-core-ios\/blinkcard-ios\/Source\/BlinkCardUX\/ScanningUX\/BlinkCardScanningAlertType.swift",
+      "filePath": "\/Users\/tonikreso\/Desktop\/sdks\/sdk-core-ios\/blinkcard-ios\/Source\/BlinkCardUX\/ScanningUX\/BlinkCardScanningAlertType.swift",
       "kind": "IntegerLiteral",
       "offset": 510,
       "length": 17,
       "value": "1"
     },
     {
-      "filePath": "\/Users\/juraskrlec\/Documents\/SDKs\/CoreIdentity\/sdk-core-ios\/blinkcard-ios\/Source\/BlinkCardUX\/ScanningUX\/BlinkCardUXTranslator.swift",
+      "filePath": "\/Users\/tonikreso\/Desktop\/sdks\/sdk-core-ios\/blinkcard-ios\/Source\/BlinkCardUX\/ScanningUX\/BlinkCardUXTranslator.swift",
       "kind": "BooleanLiteral",
       "offset": 202,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/juraskrlec\/Documents\/SDKs\/CoreIdentity\/sdk-core-ios\/blinkcard-ios\/Source\/Shared\/Bundle\/Bundle+Extension.swift",
+      "filePath": "\/Users\/tonikreso\/Desktop\/sdks\/sdk-core-ios\/blinkcard-ios\/Source\/Shared\/Bundle\/Bundle+Extension.swift",
       "kind": "Dictionary",
       "offset": 1383,
       "length": 3,
       "value": "[]"
     },
     {
-      "filePath": "\/Users\/juraskrlec\/Documents\/SDKs\/CoreIdentity\/sdk-core-ios\/blinkcard-ios\/Source\/Shared\/Camera\/Camera.swift",
+      "filePath": "\/Users\/tonikreso\/Desktop\/sdks\/sdk-core-ios\/blinkcard-ios\/Source\/Shared\/Camera\/Camera.swift",
       "kind": "BooleanLiteral",
       "offset": 1384,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/juraskrlec\/Documents\/SDKs\/CoreIdentity\/sdk-core-ios\/blinkcard-ios\/Source\/Shared\/Camera\/Camera.swift",
+      "filePath": "\/Users\/tonikreso\/Desktop\/sdks\/sdk-core-ios\/blinkcard-ios\/Source\/Shared\/Camera\/Camera.swift",
       "kind": "BooleanLiteral",
       "offset": 2256,
       "length": 4,
       "value": "true"
     },
     {
-      "filePath": "\/Users\/juraskrlec\/Documents\/SDKs\/CoreIdentity\/sdk-core-ios\/blinkcard-ios\/Source\/Shared\/Camera\/Camera.swift",
+      "filePath": "\/Users\/tonikreso\/Desktop\/sdks\/sdk-core-ios\/blinkcard-ios\/Source\/Shared\/Camera\/Camera.swift",
       "kind": "IntegerLiteral",
       "offset": 2295,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/Users\/juraskrlec\/Documents\/SDKs\/CoreIdentity\/sdk-core-ios\/blinkcard-ios\/Source\/Shared\/Camera\/Camera.swift",
+      "filePath": "\/Users\/tonikreso\/Desktop\/sdks\/sdk-core-ios\/blinkcard-ios\/Source\/Shared\/Camera\/Camera.swift",
       "kind": "BooleanLiteral",
       "offset": 5999,
       "length": 4,
       "value": "true"
     },
     {
-      "filePath": "\/Users\/juraskrlec\/Documents\/SDKs\/CoreIdentity\/sdk-core-ios\/blinkcard-ios\/Source\/Shared\/Camera\/Camera.swift",
+      "filePath": "\/Users\/tonikreso\/Desktop\/sdks\/sdk-core-ios\/blinkcard-ios\/Source\/Shared\/Camera\/Camera.swift",
       "kind": "BooleanLiteral",
       "offset": 6047,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/juraskrlec\/Documents\/SDKs\/CoreIdentity\/sdk-core-ios\/blinkcard-ios\/Source\/Shared\/Camera\/Camera.swift",
+      "filePath": "\/Users\/tonikreso\/Desktop\/sdks\/sdk-core-ios\/blinkcard-ios\/Source\/Shared\/Camera\/Camera.swift",
       "kind": "IntegerLiteral",
       "offset": 6448,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/Users\/juraskrlec\/Documents\/SDKs\/CoreIdentity\/sdk-core-ios\/blinkcard-ios\/Source\/Shared\/Camera\/Camera.swift",
+      "filePath": "\/Users\/tonikreso\/Desktop\/sdks\/sdk-core-ios\/blinkcard-ios\/Source\/Shared\/Camera\/Camera.swift",
       "kind": "BooleanLiteral",
       "offset": 6368,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/juraskrlec\/Documents\/SDKs\/CoreIdentity\/sdk-core-ios\/blinkcard-ios\/Source\/Shared\/Camera\/Camera.swift",
+      "filePath": "\/Users\/tonikreso\/Desktop\/sdks\/sdk-core-ios\/blinkcard-ios\/Source\/Shared\/Camera\/Camera.swift",
       "kind": "BooleanLiteral",
       "offset": 7954,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/juraskrlec\/Documents\/SDKs\/CoreIdentity\/sdk-core-ios\/blinkcard-ios\/Source\/Shared\/Camera\/Camera.swift",
+      "filePath": "\/Users\/tonikreso\/Desktop\/sdks\/sdk-core-ios\/blinkcard-ios\/Source\/Shared\/Camera\/Camera.swift",
       "kind": "StringLiteral",
       "offset": 9584,
       "length": 23,
       "value": "\"com.microblink.camera\""
     },
     {
-      "filePath": "\/Users\/juraskrlec\/Documents\/SDKs\/CoreIdentity\/sdk-core-ios\/blinkcard-ios\/Source\/Shared\/Camera\/Camera.swift",
+      "filePath": "\/Users\/tonikreso\/Desktop\/sdks\/sdk-core-ios\/blinkcard-ios\/Source\/Shared\/Camera\/Camera.swift",
       "kind": "StringLiteral",
       "offset": 9619,
       "length": 8,
       "value": "\"Camera\""
     },
     {
-      "filePath": "\/Users\/juraskrlec\/Documents\/SDKs\/CoreIdentity\/sdk-core-ios\/blinkcard-ios\/Source\/Shared\/Camera\/CaptureService.swift",
+      "filePath": "\/Users\/tonikreso\/Desktop\/sdks\/sdk-core-ios\/blinkcard-ios\/Source\/Shared\/Camera\/CaptureService.swift",
       "kind": "BooleanLiteral",
       "offset": 1087,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/juraskrlec\/Documents\/SDKs\/CoreIdentity\/sdk-core-ios\/blinkcard-ios\/Source\/Shared\/Camera\/CaptureService.swift",
+      "filePath": "\/Users\/tonikreso\/Desktop\/sdks\/sdk-core-ios\/blinkcard-ios\/Source\/Shared\/Camera\/CaptureService.swift",
       "kind": "BooleanLiteral",
       "offset": 1200,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/juraskrlec\/Documents\/SDKs\/CoreIdentity\/sdk-core-ios\/blinkcard-ios\/Source\/Shared\/Camera\/CaptureService.swift",
+      "filePath": "\/Users\/tonikreso\/Desktop\/sdks\/sdk-core-ios\/blinkcard-ios\/Source\/Shared\/Camera\/CaptureService.swift",
       "kind": "BooleanLiteral",
       "offset": 2293,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/juraskrlec\/Documents\/SDKs\/CoreIdentity\/sdk-core-ios\/blinkcard-ios\/Source\/Shared\/Camera\/CaptureService.swift",
+      "filePath": "\/Users\/tonikreso\/Desktop\/sdks\/sdk-core-ios\/blinkcard-ios\/Source\/Shared\/Camera\/CaptureService.swift",
       "kind": "BooleanLiteral",
       "offset": 3280,
       "length": 4,
       "value": "true"
     },
     {
-      "filePath": "\/Users\/juraskrlec\/Documents\/SDKs\/CoreIdentity\/sdk-core-ios\/blinkcard-ios\/Source\/Shared\/Camera\/CaptureService.swift",
+      "filePath": "\/Users\/tonikreso\/Desktop\/sdks\/sdk-core-ios\/blinkcard-ios\/Source\/Shared\/Camera\/CaptureService.swift",
       "kind": "StringLiteral",
       "offset": 18291,
       "length": 23,
       "value": "\"com.microblink.camera\""
     },
     {
-      "filePath": "\/Users\/juraskrlec\/Documents\/SDKs\/CoreIdentity\/sdk-core-ios\/blinkcard-ios\/Source\/Shared\/Camera\/CaptureService.swift",
+      "filePath": "\/Users\/tonikreso\/Desktop\/sdks\/sdk-core-ios\/blinkcard-ios\/Source\/Shared\/Camera\/CaptureService.swift",
       "kind": "StringLiteral",
       "offset": 18326,
       "length": 16,
       "value": "\"CaptureService\""
     },
     {
-      "filePath": "\/Users\/juraskrlec\/Documents\/SDKs\/CoreIdentity\/sdk-core-ios\/blinkcard-ios\/Source\/Shared\/Camera\/Device\/DeviceObserver.swift",
+      "filePath": "\/Users\/tonikreso\/Desktop\/sdks\/sdk-core-ios\/blinkcard-ios\/Source\/Shared\/Camera\/Device\/DeviceObserver.swift",
       "kind": "StringLiteral",
       "offset": 465,
       "length": 23,
       "value": "\"systemPreferredCamera\""
     },
     {
-      "filePath": "\/Users\/juraskrlec\/Documents\/SDKs\/CoreIdentity\/sdk-core-ios\/blinkcard-ios\/Source\/Shared\/Camera\/Model\/Types.swift",
+      "filePath": "\/Users\/tonikreso\/Desktop\/sdks\/sdk-core-ios\/blinkcard-ios\/Source\/Shared\/Camera\/Model\/Types.swift",
       "kind": "BooleanLiteral",
       "offset": 1481,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/juraskrlec\/Documents\/SDKs\/CoreIdentity\/sdk-core-ios\/blinkcard-ios\/Source\/Shared\/Camera\/Views\/CameraView.swift",
+      "filePath": "\/Users\/tonikreso\/Desktop\/sdks\/sdk-core-ios\/blinkcard-ios\/Source\/Shared\/Camera\/Views\/CameraView.swift",
       "kind": "IntegerLiteral",
       "offset": 475,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/Users\/juraskrlec\/Documents\/SDKs\/CoreIdentity\/sdk-core-ios\/blinkcard-ios\/Source\/Shared\/Network\/NetworkMonitor.swift",
+      "filePath": "\/Users\/tonikreso\/Desktop\/sdks\/sdk-core-ios\/blinkcard-ios\/Source\/Shared\/Network\/NetworkMonitor.swift",
       "kind": "StringLiteral",
       "offset": 486,
       "length": 31,
       "value": "\"com.microblink.networkmonitor\""
     },
     {
-      "filePath": "\/Users\/juraskrlec\/Documents\/SDKs\/CoreIdentity\/sdk-core-ios\/blinkcard-ios\/Source\/Shared\/Network\/NetworkMonitor.swift",
+      "filePath": "\/Users\/tonikreso\/Desktop\/sdks\/sdk-core-ios\/blinkcard-ios\/Source\/Shared\/Network\/NetworkMonitor.swift",
       "kind": "BooleanLiteral",
       "offset": 669,
       "length": 4,
       "value": "true"
     },
     {
-      "filePath": "\/Users\/juraskrlec\/Documents\/SDKs\/CoreIdentity\/sdk-core-ios\/blinkcard-ios\/Source\/Shared\/ScanningUX\/ScanningUXSettings.swift",
+      "filePath": "\/Users\/tonikreso\/Desktop\/sdks\/sdk-core-ios\/blinkcard-ios\/Source\/Shared\/ScanningUX\/ScanningUXSettings.swift",
       "kind": "BooleanLiteral",
       "offset": 1834,
       "length": 4,
       "value": "true"
     },
     {
-      "filePath": "\/Users\/juraskrlec\/Documents\/SDKs\/CoreIdentity\/sdk-core-ios\/blinkcard-ios\/Source\/Shared\/ScanningUX\/ScanningUXSettings.swift",
+      "filePath": "\/Users\/tonikreso\/Desktop\/sdks\/sdk-core-ios\/blinkcard-ios\/Source\/Shared\/ScanningUX\/ScanningUXSettings.swift",
       "kind": "BooleanLiteral",
       "offset": 1879,
       "length": 4,
       "value": "true"
     },
     {
-      "filePath": "\/Users\/juraskrlec\/Documents\/SDKs\/CoreIdentity\/sdk-core-ios\/blinkcard-ios\/Source\/Shared\/ScanningUX\/ScanningUXSettings.swift",
+      "filePath": "\/Users\/tonikreso\/Desktop\/sdks\/sdk-core-ios\/blinkcard-ios\/Source\/Shared\/ScanningUX\/ScanningUXSettings.swift",
       "kind": "BooleanLiteral",
       "offset": 2001,
       "length": 4,
       "value": "true"
     },
     {
-      "filePath": "\/Users\/juraskrlec\/Documents\/SDKs\/CoreIdentity\/sdk-core-ios\/blinkcard-ios\/Source\/Shared\/ScanningUX\/ScanningUXSettings.swift",
+      "filePath": "\/Users\/tonikreso\/Desktop\/sdks\/sdk-core-ios\/blinkcard-ios\/Source\/Shared\/ScanningUX\/ScanningUXSettings.swift",
       "kind": "BooleanLiteral",
       "offset": 2046,
       "length": 4,
       "value": "true"
     },
     {
-      "filePath": "\/Users\/juraskrlec\/Documents\/SDKs\/CoreIdentity\/sdk-core-ios\/blinkcard-ios\/Source\/Shared\/ScanningUX\/ScanningUXSettings.swift",
+      "filePath": "\/Users\/tonikreso\/Desktop\/sdks\/sdk-core-ios\/blinkcard-ios\/Source\/Shared\/ScanningUX\/ScanningUXSettings.swift",
       "kind": "FloatLiteral",
       "offset": 2105,
       "length": 4,
       "value": "10.0"
     },
     {
-      "filePath": "\/Users\/juraskrlec\/Documents\/SDKs\/CoreIdentity\/sdk-core-ios\/blinkcard-ios\/Source\/Shared\/ScanningUX\/ScanningUXSettings.swift",
+      "filePath": "\/Users\/tonikreso\/Desktop\/sdks\/sdk-core-ios\/blinkcard-ios\/Source\/Shared\/ScanningUX\/ScanningUXSettings.swift",
       "kind": "FloatLiteral",
       "offset": 2164,
       "length": 3,
       "value": "5.0"
     },
     {
-      "filePath": "\/Users\/juraskrlec\/Documents\/SDKs\/CoreIdentity\/sdk-core-ios\/blinkcard-ios\/Source\/Shared\/ScanningUX\/ScanningViewModelProtocol.swift",
+      "filePath": "\/Users\/tonikreso\/Desktop\/sdks\/sdk-core-ios\/blinkcard-ios\/Source\/Shared\/ScanningUX\/ScanningViewModelProtocol.swift",
       "kind": "StringLiteral",
       "offset": 2352,
       "length": 7,
       "value": "\"xmark\""
     },
     {
-      "filePath": "\/Users\/juraskrlec\/Documents\/SDKs\/CoreIdentity\/sdk-core-ios\/blinkcard-ios\/Source\/Shared\/ScanningUX\/ScanningViewModelProtocol.swift",
+      "filePath": "\/Users\/tonikreso\/Desktop\/sdks\/sdk-core-ios\/blinkcard-ios\/Source\/Shared\/ScanningUX\/ScanningViewModelProtocol.swift",
       "kind": "StringLiteral",
       "offset": 2383,
       "length": 8,
       "value": "\"Cancel\""
     },
     {
-      "filePath": "\/Users\/juraskrlec\/Documents\/SDKs\/CoreIdentity\/sdk-core-ios\/blinkcard-ios\/Source\/Shared\/ScanningUX\/ScanningViewModelProtocol.swift",
+      "filePath": "\/Users\/tonikreso\/Desktop\/sdks\/sdk-core-ios\/blinkcard-ios\/Source\/Shared\/ScanningUX\/ScanningViewModelProtocol.swift",
       "kind": "StringLiteral",
       "offset": 2413,
       "length": 27,
       "value": "\"Cancel scanning procedure\""
     },
     {
-      "filePath": "\/Users\/juraskrlec\/Documents\/SDKs\/CoreIdentity\/sdk-core-ios\/blinkcard-ios\/Source\/Shared\/ScanningUX\/ScanningViewModelProtocol.swift",
+      "filePath": "\/Users\/tonikreso\/Desktop\/sdks\/sdk-core-ios\/blinkcard-ios\/Source\/Shared\/ScanningUX\/ScanningViewModelProtocol.swift",
       "kind": "StringLiteral",
       "offset": 2516,
       "length": 17,
       "value": "\"bolt.slash.fill\""
     },
     {
-      "filePath": "\/Users\/juraskrlec\/Documents\/SDKs\/CoreIdentity\/sdk-core-ios\/blinkcard-ios\/Source\/Shared\/ScanningUX\/ScanningViewModelProtocol.swift",
+      "filePath": "\/Users\/tonikreso\/Desktop\/sdks\/sdk-core-ios\/blinkcard-ios\/Source\/Shared\/ScanningUX\/ScanningViewModelProtocol.swift",
       "kind": "StringLiteral",
       "offset": 2556,
       "length": 7,
       "value": "\"Torch\""
     },
     {
-      "filePath": "\/Users\/juraskrlec\/Documents\/SDKs\/CoreIdentity\/sdk-core-ios\/blinkcard-ios\/Source\/Shared\/ScanningUX\/ScanningViewModelProtocol.swift",
+      "filePath": "\/Users\/tonikreso\/Desktop\/sdks\/sdk-core-ios\/blinkcard-ios\/Source\/Shared\/ScanningUX\/ScanningViewModelProtocol.swift",
       "kind": "StringLiteral",
       "offset": 2595,
       "length": 20,
       "value": "\"Turn flashlight on\""
     },
     {
-      "filePath": "\/Users\/juraskrlec\/Documents\/SDKs\/CoreIdentity\/sdk-core-ios\/blinkcard-ios\/Source\/Shared\/ScanningUX\/ScanningViewModelProtocol.swift",
+      "filePath": "\/Users\/tonikreso\/Desktop\/sdks\/sdk-core-ios\/blinkcard-ios\/Source\/Shared\/ScanningUX\/ScanningViewModelProtocol.swift",
       "kind": "StringLiteral",
       "offset": 2919,
       "length": 11,
       "value": "\"bolt.fill\""
     },
     {
-      "filePath": "\/Users\/juraskrlec\/Documents\/SDKs\/CoreIdentity\/sdk-core-ios\/blinkcard-ios\/Source\/Shared\/ScanningUX\/ScanningViewModelProtocol.swift",
+      "filePath": "\/Users\/tonikreso\/Desktop\/sdks\/sdk-core-ios\/blinkcard-ios\/Source\/Shared\/ScanningUX\/ScanningViewModelProtocol.swift",
       "kind": "StringLiteral",
       "offset": 2952,
       "length": 17,
       "value": "\"bolt.slash.fill\""
     },
     {
-      "filePath": "\/Users\/juraskrlec\/Documents\/SDKs\/CoreIdentity\/sdk-core-ios\/blinkcard-ios\/Source\/Shared\/ScanningUX\/ScanningViewModelProtocol.swift",
+      "filePath": "\/Users\/tonikreso\/Desktop\/sdks\/sdk-core-ios\/blinkcard-ios\/Source\/Shared\/ScanningUX\/ScanningViewModelProtocol.swift",
       "kind": "StringLiteral",
       "offset": 3007,
       "length": 20,
       "value": "\"Turn flashlight on\""
     },
     {
-      "filePath": "\/Users\/juraskrlec\/Documents\/SDKs\/CoreIdentity\/sdk-core-ios\/blinkcard-ios\/Source\/Shared\/ScanningUX\/ScanningViewModelProtocol.swift",
+      "filePath": "\/Users\/tonikreso\/Desktop\/sdks\/sdk-core-ios\/blinkcard-ios\/Source\/Shared\/ScanningUX\/ScanningViewModelProtocol.swift",
       "kind": "StringLiteral",
       "offset": 3030,
       "length": 21,
       "value": "\"Turn flashlight off\""
     },
     {
-      "filePath": "\/Users\/juraskrlec\/Documents\/SDKs\/CoreIdentity\/sdk-core-ios\/blinkcard-ios\/Source\/Shared\/ScanningUX\/ScanningViewModelProtocol.swift",
+      "filePath": "\/Users\/tonikreso\/Desktop\/sdks\/sdk-core-ios\/blinkcard-ios\/Source\/Shared\/ScanningUX\/ScanningViewModelProtocol.swift",
       "kind": "BooleanLiteral",
       "offset": 3131,
       "length": 4,
       "value": "true"
     },
     {
-      "filePath": "\/Users\/juraskrlec\/Documents\/SDKs\/CoreIdentity\/sdk-core-ios\/blinkcard-ios\/Source\/Shared\/ScanningUX\/ScanningViewModelProtocol.swift",
+      "filePath": "\/Users\/tonikreso\/Desktop\/sdks\/sdk-core-ios\/blinkcard-ios\/Source\/Shared\/ScanningUX\/ScanningViewModelProtocol.swift",
       "kind": "BooleanLiteral",
       "offset": 2665,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/juraskrlec\/Documents\/SDKs\/CoreIdentity\/sdk-core-ios\/blinkcard-ios\/Source\/Shared\/ScanningUX\/ScanningViewModelProtocol.swift",
+      "filePath": "\/Users\/tonikreso\/Desktop\/sdks\/sdk-core-ios\/blinkcard-ios\/Source\/Shared\/ScanningUX\/ScanningViewModelProtocol.swift",
       "kind": "BooleanLiteral",
       "offset": 3220,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/juraskrlec\/Documents\/SDKs\/CoreIdentity\/sdk-core-ios\/blinkcard-ios\/Source\/Shared\/ScanningUX\/ScanningViewModelProtocol.swift",
+      "filePath": "\/Users\/tonikreso\/Desktop\/sdks\/sdk-core-ios\/blinkcard-ios\/Source\/Shared\/ScanningUX\/ScanningViewModelProtocol.swift",
       "kind": "StringLiteral",
       "offset": 3288,
       "length": 26,
       "value": "\"questionmark.circle.fill\""
     },
     {
-      "filePath": "\/Users\/juraskrlec\/Documents\/SDKs\/CoreIdentity\/sdk-core-ios\/blinkcard-ios\/Source\/Shared\/ScanningUX\/ScanningViewModelProtocol.swift",
+      "filePath": "\/Users\/tonikreso\/Desktop\/sdks\/sdk-core-ios\/blinkcard-ios\/Source\/Shared\/ScanningUX\/ScanningViewModelProtocol.swift",
       "kind": "StringLiteral",
       "offset": 3336,
       "length": 6,
       "value": "\"Help\""
     },
     {
-      "filePath": "\/Users\/juraskrlec\/Documents\/SDKs\/CoreIdentity\/sdk-core-ios\/blinkcard-ios\/Source\/Shared\/ScanningUX\/ScanningViewModelProtocol.swift",
+      "filePath": "\/Users\/tonikreso\/Desktop\/sdks\/sdk-core-ios\/blinkcard-ios\/Source\/Shared\/ScanningUX\/ScanningViewModelProtocol.swift",
       "kind": "StringLiteral",
       "offset": 3362,
       "length": 31,
       "value": "\"Open scanning onboarding help\""
     },
     {
-      "filePath": "\/Users\/juraskrlec\/Documents\/SDKs\/CoreIdentity\/sdk-core-ios\/blinkcard-ios\/Source\/Shared\/ScanningUX\/ScanningViewModelProtocol.swift",
+      "filePath": "\/Users\/tonikreso\/Desktop\/sdks\/sdk-core-ios\/blinkcard-ios\/Source\/Shared\/ScanningUX\/ScanningViewModelProtocol.swift",
       "kind": "BooleanLiteral",
       "offset": 3425,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/juraskrlec\/Documents\/SDKs\/CoreIdentity\/sdk-core-ios\/blinkcard-ios\/Source\/Shared\/ScanningUX\/ScanningViewModelProtocol.swift",
+      "filePath": "\/Users\/tonikreso\/Desktop\/sdks\/sdk-core-ios\/blinkcard-ios\/Source\/Shared\/ScanningUX\/ScanningViewModelProtocol.swift",
       "kind": "IntegerLiteral",
       "offset": 3640,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/Users\/juraskrlec\/Documents\/SDKs\/CoreIdentity\/sdk-core-ios\/blinkcard-ios\/Source\/Shared\/ScanningUX\/ScanningViewModelProtocol.swift",
+      "filePath": "\/Users\/tonikreso\/Desktop\/sdks\/sdk-core-ios\/blinkcard-ios\/Source\/Shared\/ScanningUX\/ScanningViewModelProtocol.swift",
       "kind": "BooleanLiteral",
       "offset": 3514,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/juraskrlec\/Documents\/SDKs\/CoreIdentity\/sdk-core-ios\/blinkcard-ios\/Source\/Shared\/ScanningUX\/ScanningViewModelProtocol.swift",
+      "filePath": "\/Users\/tonikreso\/Desktop\/sdks\/sdk-core-ios\/blinkcard-ios\/Source\/Shared\/ScanningUX\/ScanningViewModelProtocol.swift",
       "kind": "IntegerLiteral",
       "offset": 4399,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/Users\/juraskrlec\/Documents\/SDKs\/CoreIdentity\/sdk-core-ios\/blinkcard-ios\/Source\/Shared\/ScanningUX\/ScanningViewModelProtocol.swift",
+      "filePath": "\/Users\/tonikreso\/Desktop\/sdks\/sdk-core-ios\/blinkcard-ios\/Source\/Shared\/ScanningUX\/ScanningViewModelProtocol.swift",
       "kind": "IntegerLiteral",
       "offset": 5043,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/Users\/juraskrlec\/Documents\/SDKs\/CoreIdentity\/sdk-core-ios\/blinkcard-ios\/Source\/Shared\/ScanningUX\/ScanningViewModelProtocol.swift",
+      "filePath": "\/Users\/tonikreso\/Desktop\/sdks\/sdk-core-ios\/blinkcard-ios\/Source\/Shared\/ScanningUX\/ScanningViewModelProtocol.swift",
       "kind": "BooleanLiteral",
       "offset": 4885,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/juraskrlec\/Documents\/SDKs\/CoreIdentity\/sdk-core-ios\/blinkcard-ios\/Source\/Shared\/ScanningUX\/ScanningViewModelProtocol.swift",
+      "filePath": "\/Users\/tonikreso\/Desktop\/sdks\/sdk-core-ios\/blinkcard-ios\/Source\/Shared\/ScanningUX\/ScanningViewModelProtocol.swift",
       "kind": "IntegerLiteral",
       "offset": 5793,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/Users\/juraskrlec\/Documents\/SDKs\/CoreIdentity\/sdk-core-ios\/blinkcard-ios\/Source\/Shared\/ScanningUX\/ScanningViewModelProtocol.swift",
+      "filePath": "\/Users\/tonikreso\/Desktop\/sdks\/sdk-core-ios\/blinkcard-ios\/Source\/Shared\/ScanningUX\/ScanningViewModelProtocol.swift",
       "kind": "BooleanLiteral",
       "offset": 5637,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/juraskrlec\/Documents\/SDKs\/CoreIdentity\/sdk-core-ios\/blinkcard-ios\/Source\/Shared\/ScanningUX\/ScanningViewModelProtocol.swift",
+      "filePath": "\/Users\/tonikreso\/Desktop\/sdks\/sdk-core-ios\/blinkcard-ios\/Source\/Shared\/ScanningUX\/ScanningViewModelProtocol.swift",
       "kind": "BooleanLiteral",
       "offset": 6322,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/juraskrlec\/Documents\/SDKs\/CoreIdentity\/sdk-core-ios\/blinkcard-ios\/Source\/Shared\/ScanningUX\/ScanningViewModelProtocol.swift",
+      "filePath": "\/Users\/tonikreso\/Desktop\/sdks\/sdk-core-ios\/blinkcard-ios\/Source\/Shared\/ScanningUX\/ScanningViewModelProtocol.swift",
       "kind": "FloatLiteral",
       "offset": 6410,
       "length": 5,
       "value": "180.0"
     },
     {
-      "filePath": "\/Users\/juraskrlec\/Documents\/SDKs\/CoreIdentity\/sdk-core-ios\/blinkcard-ios\/Source\/Shared\/ScanningUX\/ScanningViewModelProtocol.swift",
+      "filePath": "\/Users\/tonikreso\/Desktop\/sdks\/sdk-core-ios\/blinkcard-ios\/Source\/Shared\/ScanningUX\/ScanningViewModelProtocol.swift",
       "kind": "FloatLiteral",
       "offset": 6459,
       "length": 3,
       "value": "1.0"
     },
     {
-      "filePath": "\/Users\/juraskrlec\/Documents\/SDKs\/CoreIdentity\/sdk-core-ios\/blinkcard-ios\/Source\/Shared\/ScanningUX\/ScanningViewModelProtocol.swift",
+      "filePath": "\/Users\/tonikreso\/Desktop\/sdks\/sdk-core-ios\/blinkcard-ios\/Source\/Shared\/ScanningUX\/ScanningViewModelProtocol.swift",
       "kind": "FloatLiteral",
       "offset": 6490,
       "length": 3,
       "value": "1.0"
     },
     {
-      "filePath": "\/Users\/juraskrlec\/Documents\/SDKs\/CoreIdentity\/sdk-core-ios\/blinkcard-ios\/Source\/Shared\/ScanningUX\/ScanningViewModelProtocol.swift",
+      "filePath": "\/Users\/tonikreso\/Desktop\/sdks\/sdk-core-ios\/blinkcard-ios\/Source\/Shared\/ScanningUX\/ScanningViewModelProtocol.swift",
       "kind": "BooleanLiteral",
       "offset": 6543,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/juraskrlec\/Documents\/SDKs\/CoreIdentity\/sdk-core-ios\/blinkcard-ios\/Source\/Shared\/ScanningUX\/ScanningViewModelProtocol.swift",
+      "filePath": "\/Users\/tonikreso\/Desktop\/sdks\/sdk-core-ios\/blinkcard-ios\/Source\/Shared\/ScanningUX\/ScanningViewModelProtocol.swift",
       "kind": "FloatLiteral",
       "offset": 6651,
       "length": 3,
       "value": "0.0"
     },
     {
-      "filePath": "\/Users\/juraskrlec\/Documents\/SDKs\/CoreIdentity\/sdk-core-ios\/blinkcard-ios\/Source\/Shared\/ScanningUX\/ScanningViewModelProtocol.swift",
+      "filePath": "\/Users\/tonikreso\/Desktop\/sdks\/sdk-core-ios\/blinkcard-ios\/Source\/Shared\/ScanningUX\/ScanningViewModelProtocol.swift",
       "kind": "FloatLiteral",
       "offset": 6695,
       "length": 5,
       "value": "0.586"
     },
     {
-      "filePath": "\/Users\/juraskrlec\/Documents\/SDKs\/CoreIdentity\/sdk-core-ios\/blinkcard-ios\/Source\/Shared\/ScanningUX\/ScanningViewModelProtocol.swift",
+      "filePath": "\/Users\/tonikreso\/Desktop\/sdks\/sdk-core-ios\/blinkcard-ios\/Source\/Shared\/ScanningUX\/ScanningViewModelProtocol.swift",
       "kind": "BooleanLiteral",
       "offset": 6748,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/juraskrlec\/Documents\/SDKs\/CoreIdentity\/sdk-core-ios\/blinkcard-ios\/Source\/Shared\/ScanningUX\/ScanningViewModelProtocol.swift",
+      "filePath": "\/Users\/tonikreso\/Desktop\/sdks\/sdk-core-ios\/blinkcard-ios\/Source\/Shared\/ScanningUX\/ScanningViewModelProtocol.swift",
       "kind": "FloatLiteral",
       "offset": 6799,
       "length": 3,
       "value": "0.0"
     },
     {
-      "filePath": "\/Users\/juraskrlec\/Documents\/SDKs\/CoreIdentity\/sdk-core-ios\/blinkcard-ios\/Source\/Shared\/ScanningUX\/ScanningViewModelProtocol.swift",
+      "filePath": "\/Users\/tonikreso\/Desktop\/sdks\/sdk-core-ios\/blinkcard-ios\/Source\/Shared\/ScanningUX\/ScanningViewModelProtocol.swift",
       "kind": "FloatLiteral",
       "offset": 6850,
       "length": 3,
       "value": "1.0"
     },
     {
-      "filePath": "\/Users\/juraskrlec\/Documents\/SDKs\/CoreIdentity\/sdk-core-ios\/blinkcard-ios\/Source\/Shared\/ScanningUX\/ScanningViewModelProtocol.swift",
+      "filePath": "\/Users\/tonikreso\/Desktop\/sdks\/sdk-core-ios\/blinkcard-ios\/Source\/Shared\/ScanningUX\/ScanningViewModelProtocol.swift",
       "kind": "FloatLiteral",
       "offset": 6892,
       "length": 4,
       "value": "0.45"
     },
     {
-      "filePath": "\/Users\/juraskrlec\/Documents\/SDKs\/CoreIdentity\/sdk-core-ios\/blinkcard-ios\/Source\/Shared\/ScanningUX\/ScanningViewModelProtocol.swift",
+      "filePath": "\/Users\/tonikreso\/Desktop\/sdks\/sdk-core-ios\/blinkcard-ios\/Source\/Shared\/ScanningUX\/ScanningViewModelProtocol.swift",
       "kind": "IntegerLiteral",
       "offset": 7133,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/Users\/juraskrlec\/Documents\/SDKs\/CoreIdentity\/sdk-core-ios\/blinkcard-ios\/Source\/Shared\/ScanningUX\/ScanningViewModelProtocol.swift",
+      "filePath": "\/Users\/tonikreso\/Desktop\/sdks\/sdk-core-ios\/blinkcard-ios\/Source\/Shared\/ScanningUX\/ScanningViewModelProtocol.swift",
       "kind": "StringLiteral",
       "offset": 7196,
       "length": 8,
       "value": "\"MBbeep\""
     },
     {
-      "filePath": "\/Users\/juraskrlec\/Documents\/SDKs\/CoreIdentity\/sdk-core-ios\/blinkcard-ios\/Source\/Shared\/ScanningUX\/ScanningViewModelProtocol.swift",
+      "filePath": "\/Users\/tonikreso\/Desktop\/sdks\/sdk-core-ios\/blinkcard-ios\/Source\/Shared\/ScanningUX\/ScanningViewModelProtocol.swift",
       "kind": "StringLiteral",
       "offset": 7221,
       "length": 5,
       "value": "\"wav\""
     },
     {
-      "filePath": "\/Users\/juraskrlec\/Documents\/SDKs\/CoreIdentity\/sdk-core-ios\/blinkcard-ios\/Source\/Shared\/ScanningUX\/ScanningViewModelProtocol.swift",
+      "filePath": "\/Users\/tonikreso\/Desktop\/sdks\/sdk-core-ios\/blinkcard-ios\/Source\/Shared\/ScanningUX\/ScanningViewModelProtocol.swift",
       "kind": "BooleanLiteral",
       "offset": 11273,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/juraskrlec\/Documents\/SDKs\/CoreIdentity\/sdk-core-ios\/blinkcard-ios\/Source\/Shared\/UIComponents\/Extensions\/Color+Extension.swift",
+      "filePath": "\/Users\/tonikreso\/Desktop\/sdks\/sdk-core-ios\/blinkcard-ios\/Source\/Shared\/UIComponents\/Extensions\/Color+Extension.swift",
       "kind": "StringLiteral",
       "offset": 326,
       "length": 18,
       "value": "\"verify_secondary\""
     },
     {
-      "filePath": "\/Users\/juraskrlec\/Documents\/SDKs\/CoreIdentity\/sdk-core-ios\/blinkcard-ios\/Source\/Shared\/UIComponents\/Extensions\/Color+Extension.swift",
+      "filePath": "\/Users\/tonikreso\/Desktop\/sdks\/sdk-core-ios\/blinkcard-ios\/Source\/Shared\/UIComponents\/Extensions\/Color+Extension.swift",
       "kind": "StringLiteral",
       "offset": 364,
       "length": 16,
       "value": "\"verify_primary\""
     },
     {
-      "filePath": "\/Users\/juraskrlec\/Documents\/SDKs\/CoreIdentity\/sdk-core-ios\/blinkcard-ios\/Source\/Shared\/UIComponents\/Extensions\/Color+Extension.swift",
+      "filePath": "\/Users\/tonikreso\/Desktop\/sdks\/sdk-core-ios\/blinkcard-ios\/Source\/Shared\/UIComponents\/Extensions\/Color+Extension.swift",
       "kind": "StringLiteral",
       "offset": 410,
       "length": 27,
       "value": "\"verify_tooltip_background\""
     },
     {
-      "filePath": "\/Users\/juraskrlec\/Documents\/SDKs\/CoreIdentity\/sdk-core-ios\/blinkcard-ios\/Source\/Shared\/UIComponents\/Extensions\/Color+Extension.swift",
+      "filePath": "\/Users\/tonikreso\/Desktop\/sdks\/sdk-core-ios\/blinkcard-ios\/Source\/Shared\/UIComponents\/Extensions\/Color+Extension.swift",
       "kind": "StringLiteral",
       "offset": 464,
       "length": 24,
       "value": "\"verify_help_background\""
     },
     {
-      "filePath": "\/Users\/juraskrlec\/Documents\/SDKs\/CoreIdentity\/sdk-core-ios\/blinkcard-ios\/Source\/Shared\/UIComponents\/Extensions\/Color+Extension.swift",
+      "filePath": "\/Users\/tonikreso\/Desktop\/sdks\/sdk-core-ios\/blinkcard-ios\/Source\/Shared\/UIComponents\/Extensions\/Color+Extension.swift",
       "kind": "StringLiteral",
       "offset": 511,
       "length": 19,
       "value": "\"verify_background\""
     },
     {
-      "filePath": "\/Users\/juraskrlec\/Documents\/SDKs\/CoreIdentity\/sdk-core-ios\/blinkcard-ios\/Source\/Shared\/UIComponents\/Extensions\/Color+Extension.swift",
+      "filePath": "\/Users\/tonikreso\/Desktop\/sdks\/sdk-core-ios\/blinkcard-ios\/Source\/Shared\/UIComponents\/Extensions\/Color+Extension.swift",
       "kind": "StringLiteral",
       "offset": 568,
       "length": 19,
       "value": "\"need_help_tooltip\""
     },
     {
-      "filePath": "\/Users\/juraskrlec\/Documents\/SDKs\/CoreIdentity\/sdk-core-ios\/blinkcard-ios\/Source\/Shared\/UIComponents\/Extensions\/Color+Extension.swift",
+      "filePath": "\/Users\/tonikreso\/Desktop\/sdks\/sdk-core-ios\/blinkcard-ios\/Source\/Shared\/UIComponents\/Extensions\/Color+Extension.swift",
       "kind": "StringLiteral",
       "offset": 620,
       "length": 18,
       "value": "\"toast_background\""
     },
     {
-      "filePath": "\/Users\/juraskrlec\/Documents\/SDKs\/CoreIdentity\/sdk-core-ios\/blinkcard-ios\/Source\/Shared\/UIComponents\/Extensions\/ViewModifiers.swift",
+      "filePath": "\/Users\/tonikreso\/Desktop\/sdks\/sdk-core-ios\/blinkcard-ios\/Source\/Shared\/UIComponents\/Extensions\/ViewModifiers.swift",
       "kind": "BooleanLiteral",
       "offset": 1185,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/juraskrlec\/Documents\/SDKs\/CoreIdentity\/sdk-core-ios\/blinkcard-ios\/Source\/Shared\/UIComponents\/OnboardingAlertView.swift",
+      "filePath": "\/Users\/tonikreso\/Desktop\/sdks\/sdk-core-ios\/blinkcard-ios\/Source\/Shared\/UIComponents\/OnboardingAlertView.swift",
       "kind": "IntegerLiteral",
       "offset": 426,
       "length": 2,
       "value": "40"
     },
     {
-      "filePath": "\/Users\/juraskrlec\/Documents\/SDKs\/CoreIdentity\/sdk-core-ios\/blinkcard-ios\/Source\/Shared\/UIComponents\/OnboardingSheetView.swift",
+      "filePath": "\/Users\/tonikreso\/Desktop\/sdks\/sdk-core-ios\/blinkcard-ios\/Source\/Shared\/UIComponents\/OnboardingSheetView.swift",
       "kind": "IntegerLiteral",
       "offset": 462,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/Users\/juraskrlec\/Documents\/SDKs\/CoreIdentity\/sdk-core-ios\/blinkcard-ios\/Source\/Shared\/UIComponents\/OnboardingSheetView.swift",
+      "filePath": "\/Users\/tonikreso\/Desktop\/sdks\/sdk-core-ios\/blinkcard-ios\/Source\/Shared\/UIComponents\/OnboardingSheetView.swift",
       "kind": "IntegerLiteral",
       "offset": 3984,
       "length": 2,
       "value": "40"
     },
     {
-      "filePath": "\/Users\/juraskrlec\/Documents\/SDKs\/CoreIdentity\/sdk-core-ios\/blinkcard-ios\/Source\/Shared\/UIComponents\/OnboardingSheetView.swift",
+      "filePath": "\/Users\/tonikreso\/Desktop\/sdks\/sdk-core-ios\/blinkcard-ios\/Source\/Shared\/UIComponents\/OnboardingSheetView.swift",
       "kind": "IntegerLiteral",
       "offset": 6118,
       "length": 2,
       "value": "40"
     },
     {
-      "filePath": "\/Users\/juraskrlec\/Documents\/SDKs\/CoreIdentity\/sdk-core-ios\/blinkcard-ios\/Source\/Shared\/UIComponents\/Reticle.swift",
+      "filePath": "\/Users\/tonikreso\/Desktop\/sdks\/sdk-core-ios\/blinkcard-ios\/Source\/Shared\/UIComponents\/Reticle.swift",
       "kind": "BooleanLiteral",
       "offset": 907,
       "length": 4,
       "value": "true"
     },
     {
-      "filePath": "\/Users\/juraskrlec\/Documents\/SDKs\/CoreIdentity\/sdk-core-ios\/blinkcard-ios\/Source\/Shared\/UIComponents\/Reticle.swift",
+      "filePath": "\/Users\/tonikreso\/Desktop\/sdks\/sdk-core-ios\/blinkcard-ios\/Source\/Shared\/UIComponents\/Reticle.swift",
       "kind": "FloatLiteral",
       "offset": 2275,
       "length": 3,
       "value": "3.0"
     },
     {
-      "filePath": "\/Users\/juraskrlec\/Documents\/SDKs\/CoreIdentity\/sdk-core-ios\/blinkcard-ios\/Source\/Shared\/UIComponents\/Reticle.swift",
+      "filePath": "\/Users\/tonikreso\/Desktop\/sdks\/sdk-core-ios\/blinkcard-ios\/Source\/Shared\/UIComponents\/Reticle.swift",
       "kind": "IntegerLiteral",
       "offset": 2329,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/Users\/juraskrlec\/Documents\/SDKs\/CoreIdentity\/sdk-core-ios\/blinkcard-ios\/Source\/Shared\/UIComponents\/Reticle.swift",
+      "filePath": "\/Users\/tonikreso\/Desktop\/sdks\/sdk-core-ios\/blinkcard-ios\/Source\/Shared\/UIComponents\/Reticle.swift",
       "kind": "IntegerLiteral",
       "offset": 2442,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/Users\/juraskrlec\/Documents\/SDKs\/CoreIdentity\/sdk-core-ios\/blinkcard-ios\/Source\/Shared\/UIComponents\/Reticle.swift",
+      "filePath": "\/Users\/tonikreso\/Desktop\/sdks\/sdk-core-ios\/blinkcard-ios\/Source\/Shared\/UIComponents\/Reticle.swift",
       "kind": "FloatLiteral",
       "offset": 2707,
       "length": 3,
       "value": "1.0"
     },
     {
-      "filePath": "\/Users\/juraskrlec\/Documents\/SDKs\/CoreIdentity\/sdk-core-ios\/blinkcard-ios\/Source\/Shared\/UIComponents\/Reticle.swift",
+      "filePath": "\/Users\/tonikreso\/Desktop\/sdks\/sdk-core-ios\/blinkcard-ios\/Source\/Shared\/UIComponents\/Reticle.swift",
       "kind": "FloatLiteral",
       "offset": 2718,
       "length": 3,
       "value": "0.2"
     },
     {
-      "filePath": "\/Users\/juraskrlec\/Documents\/SDKs\/CoreIdentity\/sdk-core-ios\/blinkcard-ios\/Source\/Shared\/UIComponents\/Reticle.swift",
+      "filePath": "\/Users\/tonikreso\/Desktop\/sdks\/sdk-core-ios\/blinkcard-ios\/Source\/Shared\/UIComponents\/Reticle.swift",
       "kind": "FloatLiteral",
       "offset": 2793,
       "length": 4,
       "value": "1.13"
     },
     {
-      "filePath": "\/Users\/juraskrlec\/Documents\/SDKs\/CoreIdentity\/sdk-core-ios\/blinkcard-ios\/Source\/Shared\/UIComponents\/Reticle.swift",
+      "filePath": "\/Users\/tonikreso\/Desktop\/sdks\/sdk-core-ios\/blinkcard-ios\/Source\/Shared\/UIComponents\/Reticle.swift",
       "kind": "BooleanLiteral",
       "offset": 2836,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/juraskrlec\/Documents\/SDKs\/CoreIdentity\/sdk-core-ios\/blinkcard-ios\/Source\/Shared\/UIComponents\/Reticle.swift",
+      "filePath": "\/Users\/tonikreso\/Desktop\/sdks\/sdk-core-ios\/blinkcard-ios\/Source\/Shared\/UIComponents\/Reticle.swift",
       "kind": "FloatLiteral",
       "offset": 2858,
       "length": 3,
       "value": "1.5"
     },
     {
-      "filePath": "\/Users\/juraskrlec\/Documents\/SDKs\/CoreIdentity\/sdk-core-ios\/blinkcard-ios\/Source\/Shared\/UIComponents\/Reticle.swift",
+      "filePath": "\/Users\/tonikreso\/Desktop\/sdks\/sdk-core-ios\/blinkcard-ios\/Source\/Shared\/UIComponents\/Reticle.swift",
       "kind": "FloatLiteral",
       "offset": 2940,
       "length": 4,
       "value": "0.55"
     },
     {
-      "filePath": "\/Users\/juraskrlec\/Documents\/SDKs\/CoreIdentity\/sdk-core-ios\/blinkcard-ios\/Source\/Shared\/UIComponents\/Reticle.swift",
+      "filePath": "\/Users\/tonikreso\/Desktop\/sdks\/sdk-core-ios\/blinkcard-ios\/Source\/Shared\/UIComponents\/Reticle.swift",
       "kind": "FloatLiteral",
       "offset": 3021,
       "length": 4,
       "value": "0.55"
     },
     {
-      "filePath": "\/Users\/juraskrlec\/Documents\/SDKs\/CoreIdentity\/sdk-core-ios\/blinkcard-ios\/Source\/Shared\/UIComponents\/Reticle.swift",
+      "filePath": "\/Users\/tonikreso\/Desktop\/sdks\/sdk-core-ios\/blinkcard-ios\/Source\/Shared\/UIComponents\/Reticle.swift",
       "kind": "FloatLiteral",
       "offset": 3033,
       "length": 4,
       "value": "0.55"
     },
     {
-      "filePath": "\/Users\/juraskrlec\/Documents\/SDKs\/CoreIdentity\/sdk-core-ios\/blinkcard-ios\/Source\/Shared\/UIComponents\/Reticle.swift",
+      "filePath": "\/Users\/tonikreso\/Desktop\/sdks\/sdk-core-ios\/blinkcard-ios\/Source\/Shared\/UIComponents\/Reticle.swift",
       "kind": "FloatLiteral",
       "offset": 3113,
       "length": 4,
       "value": "0.55"
     },
     {
-      "filePath": "\/Users\/juraskrlec\/Documents\/SDKs\/CoreIdentity\/sdk-core-ios\/blinkcard-ios\/Source\/Shared\/UIComponents\/Reticle.swift",
+      "filePath": "\/Users\/tonikreso\/Desktop\/sdks\/sdk-core-ios\/blinkcard-ios\/Source\/Shared\/UIComponents\/Reticle.swift",
       "kind": "BooleanLiteral",
       "offset": 3156,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/juraskrlec\/Documents\/SDKs\/CoreIdentity\/sdk-core-ios\/blinkcard-ios\/Source\/Shared\/UIComponents\/Reticle.swift",
+      "filePath": "\/Users\/tonikreso\/Desktop\/sdks\/sdk-core-ios\/blinkcard-ios\/Source\/Shared\/UIComponents\/Reticle.swift",
       "kind": "FloatLiteral",
       "offset": 3178,
       "length": 4,
       "value": "0.55"
     },
     {
-      "filePath": "\/Users\/juraskrlec\/Documents\/SDKs\/CoreIdentity\/sdk-core-ios\/blinkcard-ios\/Source\/Shared\/UIComponents\/State\/ReticleStateMachineProtocol.swift",
+      "filePath": "\/Users\/tonikreso\/Desktop\/sdks\/sdk-core-ios\/blinkcard-ios\/Source\/Shared\/UIComponents\/State\/ReticleStateMachineProtocol.swift",
       "kind": "FloatLiteral",
       "offset": 274,
       "length": 3,
       "value": "1.5"
     },
     {
-      "filePath": "\/Users\/juraskrlec\/Documents\/SDKs\/CoreIdentity\/sdk-core-ios\/blinkcard-ios\/Source\/Shared\/UIComponents\/State\/ReticleStateMachineProtocol.swift",
+      "filePath": "\/Users\/tonikreso\/Desktop\/sdks\/sdk-core-ios\/blinkcard-ios\/Source\/Shared\/UIComponents\/State\/ReticleStateMachineProtocol.swift",
       "kind": "BooleanLiteral",
       "offset": 1077,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/juraskrlec\/Documents\/SDKs\/CoreIdentity\/sdk-core-ios\/blinkcard-ios\/Source\/Shared\/UIComponents\/Toast\/Toast.swift",
+      "filePath": "\/Users\/tonikreso\/Desktop\/sdks\/sdk-core-ios\/blinkcard-ios\/Source\/Shared\/UIComponents\/Toast\/Toast.swift",
       "kind": "IntegerLiteral",
       "offset": 337,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/Users\/juraskrlec\/Documents\/SDKs\/CoreIdentity\/sdk-core-ios\/blinkcard-ios\/Source\/Shared\/UIComponents\/Toast\/Toast.swift",
+      "filePath": "\/Users\/tonikreso\/Desktop\/sdks\/sdk-core-ios\/blinkcard-ios\/Source\/Shared\/UIComponents\/Toast\/Toast.swift",
       "kind": "FloatLiteral",
       "offset": 431,
       "length": 3,
       "value": "3.0"
     },
     {
-      "filePath": "\/Users\/juraskrlec\/Documents\/SDKs\/CoreIdentity\/sdk-core-ios\/blinkcard-ios\/Source\/Shared\/UIComponents\/Toast\/Toast.swift",
+      "filePath": "\/Users\/tonikreso\/Desktop\/sdks\/sdk-core-ios\/blinkcard-ios\/Source\/Shared\/UIComponents\/Toast\/Toast.swift",
       "kind": "FloatLiteral",
       "offset": 489,
       "length": 3,
       "value": "0.8"
     },
     {
-      "filePath": "\/Users\/juraskrlec\/Documents\/SDKs\/CoreIdentity\/sdk-core-ios\/blinkcard-ios\/Source\/Shared\/UIComponents\/Toast\/Toast.swift",
+      "filePath": "\/Users\/tonikreso\/Desktop\/sdks\/sdk-core-ios\/blinkcard-ios\/Source\/Shared\/UIComponents\/Toast\/Toast.swift",
       "kind": "FloatLiteral",
       "offset": 2971,
       "length": 3,
       "value": "3.0"
     },
     {
-      "filePath": "\/Users\/juraskrlec\/Documents\/SDKs\/CoreIdentity\/sdk-core-ios\/blinkcard-ios\/Source\/Shared\/UIComponents\/Toast\/Toast.swift",
+      "filePath": "\/Users\/tonikreso\/Desktop\/sdks\/sdk-core-ios\/blinkcard-ios\/Source\/Shared\/UIComponents\/Toast\/Toast.swift",
       "kind": "FloatLiteral",
       "offset": 3029,
       "length": 3,
       "value": "0.8"
     },
     {
-      "filePath": "\/Users\/juraskrlec\/Documents\/SDKs\/CoreIdentity\/sdk-core-ios\/.build\/Build\/Intermediates.noindex\/ArchiveIntermediates\/BlinkCardUX\/IntermediateBuildFilesPath\/BlinkCardUX.build\/Release-iphonesimulator\/BlinkCardUX-t.build\/DerivedSources\/GeneratedAssetSymbols.swift",
+      "filePath": "\/Users\/tonikreso\/Desktop\/sdks\/sdk-core-ios\/.build\/Build\/Intermediates.noindex\/ArchiveIntermediates\/BlinkCardUX\/IntermediateBuildFilesPath\/BlinkCardUX.build\/Release-iphonesimulator\/BlinkCardUX-t.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
       "offset": 640,
       "length": 19,
       "value": "\"need_help_tooltip\""
     },
     {
-      "filePath": "\/Users\/juraskrlec\/Documents\/SDKs\/CoreIdentity\/sdk-core-ios\/.build\/Build\/Intermediates.noindex\/ArchiveIntermediates\/BlinkCardUX\/IntermediateBuildFilesPath\/BlinkCardUX.build\/Release-iphonesimulator\/BlinkCardUX-t.build\/DerivedSources\/GeneratedAssetSymbols.swift",
+      "filePath": "\/Users\/tonikreso\/Desktop\/sdks\/sdk-core-ios\/.build\/Build\/Intermediates.noindex\/ArchiveIntermediates\/BlinkCardUX\/IntermediateBuildFilesPath\/BlinkCardUX.build\/Release-iphonesimulator\/BlinkCardUX-t.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
       "offset": 800,
       "length": 18,
       "value": "\"toast_background\""
     },
     {
-      "filePath": "\/Users\/juraskrlec\/Documents\/SDKs\/CoreIdentity\/sdk-core-ios\/.build\/Build\/Intermediates.noindex\/ArchiveIntermediates\/BlinkCardUX\/IntermediateBuildFilesPath\/BlinkCardUX.build\/Release-iphonesimulator\/BlinkCardUX-t.build\/DerivedSources\/GeneratedAssetSymbols.swift",
+      "filePath": "\/Users\/tonikreso\/Desktop\/sdks\/sdk-core-ios\/.build\/Build\/Intermediates.noindex\/ArchiveIntermediates\/BlinkCardUX\/IntermediateBuildFilesPath\/BlinkCardUX.build\/Release-iphonesimulator\/BlinkCardUX-t.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
       "offset": 961,
       "length": 19,
       "value": "\"verify_background\""
     },
     {
-      "filePath": "\/Users\/juraskrlec\/Documents\/SDKs\/CoreIdentity\/sdk-core-ios\/.build\/Build\/Intermediates.noindex\/ArchiveIntermediates\/BlinkCardUX\/IntermediateBuildFilesPath\/BlinkCardUX.build\/Release-iphonesimulator\/BlinkCardUX-t.build\/DerivedSources\/GeneratedAssetSymbols.swift",
+      "filePath": "\/Users\/tonikreso\/Desktop\/sdks\/sdk-core-ios\/.build\/Build\/Intermediates.noindex\/ArchiveIntermediates\/BlinkCardUX\/IntermediateBuildFilesPath\/BlinkCardUX.build\/Release-iphonesimulator\/BlinkCardUX-t.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
       "offset": 1132,
       "length": 24,
       "value": "\"verify_help_background\""
     },
     {
-      "filePath": "\/Users\/juraskrlec\/Documents\/SDKs\/CoreIdentity\/sdk-core-ios\/.build\/Build\/Intermediates.noindex\/ArchiveIntermediates\/BlinkCardUX\/IntermediateBuildFilesPath\/BlinkCardUX.build\/Release-iphonesimulator\/BlinkCardUX-t.build\/DerivedSources\/GeneratedAssetSymbols.swift",
+      "filePath": "\/Users\/tonikreso\/Desktop\/sdks\/sdk-core-ios\/.build\/Build\/Intermediates.noindex\/ArchiveIntermediates\/BlinkCardUX\/IntermediateBuildFilesPath\/BlinkCardUX.build\/Release-iphonesimulator\/BlinkCardUX-t.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
       "offset": 1293,
       "length": 16,
       "value": "\"verify_primary\""
     },
     {
-      "filePath": "\/Users\/juraskrlec\/Documents\/SDKs\/CoreIdentity\/sdk-core-ios\/.build\/Build\/Intermediates.noindex\/ArchiveIntermediates\/BlinkCardUX\/IntermediateBuildFilesPath\/BlinkCardUX.build\/Release-iphonesimulator\/BlinkCardUX-t.build\/DerivedSources\/GeneratedAssetSymbols.swift",
+      "filePath": "\/Users\/tonikreso\/Desktop\/sdks\/sdk-core-ios\/.build\/Build\/Intermediates.noindex\/ArchiveIntermediates\/BlinkCardUX\/IntermediateBuildFilesPath\/BlinkCardUX.build\/Release-iphonesimulator\/BlinkCardUX-t.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
       "offset": 1450,
       "length": 18,
       "value": "\"verify_secondary\""
     },
     {
-      "filePath": "\/Users\/juraskrlec\/Documents\/SDKs\/CoreIdentity\/sdk-core-ios\/.build\/Build\/Intermediates.noindex\/ArchiveIntermediates\/BlinkCardUX\/IntermediateBuildFilesPath\/BlinkCardUX.build\/Release-iphonesimulator\/BlinkCardUX-t.build\/DerivedSources\/GeneratedAssetSymbols.swift",
+      "filePath": "\/Users\/tonikreso\/Desktop\/sdks\/sdk-core-ios\/.build\/Build\/Intermediates.noindex\/ArchiveIntermediates\/BlinkCardUX\/IntermediateBuildFilesPath\/BlinkCardUX.build\/Release-iphonesimulator\/BlinkCardUX-t.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
       "offset": 1626,
       "length": 27,
       "value": "\"verify_tooltip_background\""
     },
     {
-      "filePath": "\/Users\/juraskrlec\/Documents\/SDKs\/CoreIdentity\/sdk-core-ios\/.build\/Build\/Intermediates.noindex\/ArchiveIntermediates\/BlinkCardUX\/IntermediateBuildFilesPath\/BlinkCardUX.build\/Release-iphonesimulator\/BlinkCardUX-t.build\/DerivedSources\/GeneratedAssetSymbols.swift",
+      "filePath": "\/Users\/tonikreso\/Desktop\/sdks\/sdk-core-ios\/.build\/Build\/Intermediates.noindex\/ArchiveIntermediates\/BlinkCardUX\/IntermediateBuildFilesPath\/BlinkCardUX.build\/Release-iphonesimulator\/BlinkCardUX-t.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
       "offset": 1902,
       "length": 20,
       "value": "\"all_fields_visible\""
     },
     {
-      "filePath": "\/Users\/juraskrlec\/Documents\/SDKs\/CoreIdentity\/sdk-core-ios\/.build\/Build\/Intermediates.noindex\/ArchiveIntermediates\/BlinkCardUX\/IntermediateBuildFilesPath\/BlinkCardUX.build\/Release-iphonesimulator\/BlinkCardUX-t.build\/DerivedSources\/GeneratedAssetSymbols.swift",
+      "filePath": "\/Users\/tonikreso\/Desktop\/sdks\/sdk-core-ios\/.build\/Build\/Intermediates.noindex\/ArchiveIntermediates\/BlinkCardUX\/IntermediateBuildFilesPath\/BlinkCardUX.build\/Release-iphonesimulator\/BlinkCardUX-t.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
       "offset": 2049,
       "length": 11,
       "value": "\"back_card\""
     },
     {
-      "filePath": "\/Users\/juraskrlec\/Documents\/SDKs\/CoreIdentity\/sdk-core-ios\/.build\/Build\/Intermediates.noindex\/ArchiveIntermediates\/BlinkCardUX\/IntermediateBuildFilesPath\/BlinkCardUX.build\/Release-iphonesimulator\/BlinkCardUX-t.build\/DerivedSources\/GeneratedAssetSymbols.swift",
+      "filePath": "\/Users\/tonikreso\/Desktop\/sdks\/sdk-core-ios\/.build\/Build\/Intermediates.noindex\/ArchiveIntermediates\/BlinkCardUX\/IntermediateBuildFilesPath\/BlinkCardUX.build\/Release-iphonesimulator\/BlinkCardUX-t.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
       "offset": 2191,
       "length": 13,
       "value": "\"card_number\""
     },
     {
-      "filePath": "\/Users\/juraskrlec\/Documents\/SDKs\/CoreIdentity\/sdk-core-ios\/.build\/Build\/Intermediates.noindex\/ArchiveIntermediates\/BlinkCardUX\/IntermediateBuildFilesPath\/BlinkCardUX.build\/Release-iphonesimulator\/BlinkCardUX-t.build\/DerivedSources\/GeneratedAssetSymbols.swift",
+      "filePath": "\/Users\/tonikreso\/Desktop\/sdks\/sdk-core-ios\/.build\/Build\/Intermediates.noindex\/ArchiveIntermediates\/BlinkCardUX\/IntermediateBuildFilesPath\/BlinkCardUX.build\/Release-iphonesimulator\/BlinkCardUX-t.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
       "offset": 2337,
       "length": 14,
       "value": "\"demo_overlay\""
     },
     {
-      "filePath": "\/Users\/juraskrlec\/Documents\/SDKs\/CoreIdentity\/sdk-core-ios\/.build\/Build\/Intermediates.noindex\/ArchiveIntermediates\/BlinkCardUX\/IntermediateBuildFilesPath\/BlinkCardUX.build\/Release-iphonesimulator\/BlinkCardUX-t.build\/DerivedSources\/GeneratedAssetSymbols.swift",
+      "filePath": "\/Users\/tonikreso\/Desktop\/sdks\/sdk-core-ios\/.build\/Build\/Intermediates.noindex\/ArchiveIntermediates\/BlinkCardUX\/IntermediateBuildFilesPath\/BlinkCardUX.build\/Release-iphonesimulator\/BlinkCardUX-t.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
       "offset": 2480,
       "length": 12,
       "value": "\"front_card\""
     },
     {
-      "filePath": "\/Users\/juraskrlec\/Documents\/SDKs\/CoreIdentity\/sdk-core-ios\/.build\/Build\/Intermediates.noindex\/ArchiveIntermediates\/BlinkCardUX\/IntermediateBuildFilesPath\/BlinkCardUX.build\/Release-iphonesimulator\/BlinkCardUX-t.build\/DerivedSources\/GeneratedAssetSymbols.swift",
+      "filePath": "\/Users\/tonikreso\/Desktop\/sdks\/sdk-core-ios\/.build\/Build\/Intermediates.noindex\/ArchiveIntermediates\/BlinkCardUX\/IntermediateBuildFilesPath\/BlinkCardUX.build\/Release-iphonesimulator\/BlinkCardUX-t.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
       "offset": 2623,
       "length": 13,
       "value": "\"harsh_light\""
     },
     {
-      "filePath": "\/Users\/juraskrlec\/Documents\/SDKs\/CoreIdentity\/sdk-core-ios\/.build\/Build\/Intermediates.noindex\/ArchiveIntermediates\/BlinkCardUX\/IntermediateBuildFilesPath\/BlinkCardUX.build\/Release-iphonesimulator\/BlinkCardUX-t.build\/DerivedSources\/GeneratedAssetSymbols.swift",
+      "filePath": "\/Users\/tonikreso\/Desktop\/sdks\/sdk-core-ios\/.build\/Build\/Intermediates.noindex\/ArchiveIntermediates\/BlinkCardUX\/IntermediateBuildFilesPath\/BlinkCardUX.build\/Release-iphonesimulator\/BlinkCardUX-t.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
       "offset": 2765,
       "length": 12,
       "value": "\"keep_still\""
     },
     {
-      "filePath": "\/Users\/juraskrlec\/Documents\/SDKs\/CoreIdentity\/sdk-core-ios\/.build\/Build\/Intermediates.noindex\/ArchiveIntermediates\/BlinkCardUX\/IntermediateBuildFilesPath\/BlinkCardUX.build\/Release-iphonesimulator\/BlinkCardUX-t.build\/DerivedSources\/GeneratedAssetSymbols.swift",
+      "filePath": "\/Users\/tonikreso\/Desktop\/sdks\/sdk-core-ios\/.build\/Build\/Intermediates.noindex\/ArchiveIntermediates\/BlinkCardUX\/IntermediateBuildFilesPath\/BlinkCardUX.build\/Release-iphonesimulator\/BlinkCardUX-t.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
       "offset": 2910,
       "length": 14,
       "value": "\"mb_checkmark\""
     },
     {
-      "filePath": "\/Users\/juraskrlec\/Documents\/SDKs\/CoreIdentity\/sdk-core-ios\/.build\/Build\/Intermediates.noindex\/ArchiveIntermediates\/BlinkCardUX\/IntermediateBuildFilesPath\/BlinkCardUX.build\/Release-iphonesimulator\/BlinkCardUX-t.build\/DerivedSources\/GeneratedAssetSymbols.swift",
+      "filePath": "\/Users\/tonikreso\/Desktop\/sdks\/sdk-core-ios\/.build\/Build\/Intermediates.noindex\/ArchiveIntermediates\/BlinkCardUX\/IntermediateBuildFilesPath\/BlinkCardUX.build\/Release-iphonesimulator\/BlinkCardUX-t.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
       "offset": 3064,
       "length": 18,
       "value": "\"no_camera_access\""
     },
     {
-      "filePath": "\/Users\/juraskrlec\/Documents\/SDKs\/CoreIdentity\/sdk-core-ios\/.build\/Build\/Intermediates.noindex\/ArchiveIntermediates\/BlinkCardUX\/IntermediateBuildFilesPath\/BlinkCardUX.build\/Release-iphonesimulator\/BlinkCardUX-t.build\/DerivedSources\/GeneratedAssetSymbols.swift",
+      "filePath": "\/Users\/tonikreso\/Desktop\/sdks\/sdk-core-ios\/.build\/Build\/Intermediates.noindex\/ArchiveIntermediates\/BlinkCardUX\/IntermediateBuildFilesPath\/BlinkCardUX.build\/Release-iphonesimulator\/BlinkCardUX-t.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
       "offset": 3227,
       "length": 20,
       "value": "\"production_overlay\""
     },
     {
-      "filePath": "\/Users\/juraskrlec\/Documents\/SDKs\/CoreIdentity\/sdk-core-ios\/.build\/Build\/Intermediates.noindex\/ArchiveIntermediates\/BlinkCardUX\/IntermediateBuildFilesPath\/BlinkCardUX.build\/Release-iphonesimulator\/BlinkCardUX-t.build\/DerivedSources\/GeneratedAssetSymbols.swift",
+      "filePath": "\/Users\/tonikreso\/Desktop\/sdks\/sdk-core-ios\/.build\/Build\/Intermediates.noindex\/ArchiveIntermediates\/BlinkCardUX\/IntermediateBuildFilesPath\/BlinkCardUX.build\/Release-iphonesimulator\/BlinkCardUX-t.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
       "offset": 3389,
       "length": 19,
